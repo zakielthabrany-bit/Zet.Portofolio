@@ -1,0 +1,154 @@
+document.addEventListener('DOMContentLoaded', () => {
+    // 1. Mobile Menu Toggle
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mobileMenu = document.querySelector('.mobile-menu');
+    const mobileNavItems = document.querySelectorAll('.mobile-nav-item');
+
+    menuToggle.addEventListener('click', () => {
+        mobileMenu.classList.toggle('active');
+    });
+
+    mobileNavItems.forEach(item => {
+        item.addEventListener('click', () => {
+            mobileMenu.classList.remove('active');
+        });
+    });
+
+    // 2. Scrollspy for Sticky Navbar
+    const sections = document.querySelectorAll('section');
+    const navItems = document.querySelectorAll('.nav-item');
+
+    window.addEventListener('scroll', () => {
+        let current = '';
+        const scrollY = window.pageYOffset;
+
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.clientHeight;
+            // Add a little offset to trigger earlier
+            if (scrollY >= (sectionTop - 200)) {
+                current = section.getAttribute('id');
+            }
+        });
+
+        navItems.forEach(item => {
+            item.classList.remove('active');
+            if (item.getAttribute('href') === `#${current}`) {
+                item.classList.add('active');
+            }
+        });
+    });
+
+
+    // 4. Lightbox Modal
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxClose = document.getElementById('lightbox-close');
+    const projectImgs = document.querySelectorAll('.project-img');
+
+    projectImgs.forEach(img => {
+        img.parentElement.addEventListener('click', () => {
+            lightboxImg.src = img.src;
+            lightbox.classList.add('active');
+        });
+    });
+
+    lightboxClose.addEventListener('click', () => {
+        lightbox.classList.remove('active');
+    });
+
+    lightbox.addEventListener('click', (e) => {
+        if (e.target === lightbox) {
+            lightbox.classList.remove('active');
+        }
+    });
+
+    // 5. Contact Form Validation and Submission (Simulated)
+    const contactForm = document.getElementById('contact-form');
+    const formSuccess = document.getElementById('form-success');
+
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        let isValid = true;
+        const name = document.getElementById('name');
+        const email = document.getElementById('email');
+        const message = document.getElementById('message');
+
+        // Reset errors
+        document.querySelectorAll('.form-group').forEach(group => group.classList.remove('error'));
+
+        // Validate Name
+        if (name.value.trim().length < 3) {
+            name.parentElement.classList.add('error');
+            isValid = false;
+        }
+
+        // Validate Email (Basic Regex)
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(email.value.trim())) {
+            email.parentElement.classList.add('error');
+            isValid = false;
+        }
+
+        // Validate Message
+        if (message.value.trim().length < 10) {
+            message.parentElement.classList.add('error');
+            isValid = false;
+        }
+
+        if (isValid) {
+            // Simulate AJAX submission
+            const btn = contactForm.querySelector('.submit-btn');
+            const originalText = btn.innerText;
+            btn.innerText = 'Sending...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                contactForm.reset();
+                btn.innerText = originalText;
+                btn.disabled = false;
+                formSuccess.classList.remove('hidden');
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    formSuccess.classList.add('hidden');
+                }, 5000);
+            }, 1500);
+        }
+    });
+
+    // 6. Scroll Animation Observer
+    const elementsToAnimate = document.querySelectorAll('.section-title, .about-grid > div, .about-quote, .service-item, .category-title, .project-card, .contact-info, .contact-form-container');
+    elementsToAnimate.forEach((el, index) => {
+        el.classList.add('animate-on-scroll');
+        // Add a slight stagger effect based on index for grouped elements like project cards
+        if (el.classList.contains('project-card') || el.classList.contains('service-item')) {
+            el.style.transitionDelay = `${(index % 3) * 100}ms`;
+        }
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+            } else {
+                entry.target.classList.remove('visible');
+            }
+        });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.animate-on-scroll').forEach(el => {
+        observer.observe(el);
+    });
+});
+
+// Add a simple fade-in keyframe dynamically for portfolio filtering
+const style = document.createElement('style');
+style.innerHTML = `
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+`;
+document.head.appendChild(style);

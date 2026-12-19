@@ -11,6 +11,9 @@ node_modules
 dist
 dist-ssr
 *.local
+.next
+.vercel
+out
 
 # Editor directories and files
 .vscode/*
@@ -24,8 +27,3 @@ dist-ssr
 *.sw?
 
 .env.local
-
-.next/
-*.bak
-.env*
-

@@ -100,6 +100,7 @@ const HWF_CSS = `
 .hwf-col a, .hwf-up {
   color: inherit; text-decoration: none; opacity: .78; background: none; border: 0; padding: 0;
   font: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer;
+  overflow-wrap: anywhere;
   background-image: linear-gradient(currentColor, currentColor); background-size: 0% 1px;
   background-repeat: no-repeat; background-position: 0 100%; transition: opacity .25s ease, background-size .35s cubic-bezier(.2,.7,.1,1);
 }
@@ -114,6 +115,10 @@ const HWF_CSS = `
 @media (max-width: 720px) {
   .hwf-top { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); row-gap: 18px; }
   .hwf-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 460px) {
+  .hwf-top { grid-template-columns: minmax(0, 1fr); row-gap: 16px; padding-inline: 18px; }
+  .hwf-rule { margin-inline: 18px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .hwf-col a, .hwf-up { transition: none; }

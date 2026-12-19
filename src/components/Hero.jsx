@@ -38,7 +38,7 @@ const Hero = () => {
   const opacityParallax = useTransform(scrollY, [0, 400], [1, 0]);
 
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center pt-24 pb-8 px-8 relative overflow-hidden">
+    <section id="home" className="min-h-screen flex items-center justify-center pt-28 pb-10 px-4 sm:px-8 relative overflow-hidden">
       <div className="text-center w-full max-w-[1000px] z-10 relative">
         
         {/* Parallax Wrapper */}
@@ -61,7 +61,7 @@ const Hero = () => {
                   transition: { staggerChildren: 0.05, delayChildren: 0.2 }
                 }
               }}
-              className="text-[clamp(4rem,12vw,8rem)] font-bold leading-[0.9] tracking-[-0.04em] uppercase font-heading flex flex-col items-center"
+              className="text-[clamp(2.5rem,11.5vw,8rem)] font-bold leading-[0.9] tracking-[-0.04em] uppercase font-heading flex flex-col items-center"
             >
               <span className="flex overflow-hidden">
                 {"ZET".split("").map((letter, i) => (
@@ -82,7 +82,7 @@ const Hero = () => {
                   hidden: { opacity: 0, y: 12 },
                   visible: { opacity: 1, y: 0, transition: { duration: 0.8, delay: 0.4, ease: [0.16, 1, 0.3, 1] } }
                 }}
-                className="normal-case text-[clamp(0.85rem,2.2vw,1.25rem)] font-medium tracking-[0.35em] opacity-60 mt-2 mb-1"
+                className="normal-case text-[clamp(0.8rem,2.2vw,1.25rem)] font-medium tracking-[0.2em] sm:tracking-[0.35em] opacity-60 mt-2 mb-1"
               >
                 Zaki El Thabrany
               </motion.span>
@@ -110,7 +110,7 @@ const Hero = () => {
           transition={{ duration: 0.8, delay: 0.3 }}
           className="flex flex-col md:flex-row justify-between items-center md:items-end mt-12 gap-8 md:gap-0"
         >
-          <span className="font-heading font-bold text-2xl">©2026</span>
+          <span className="font-heading font-bold text-xl sm:text-2xl">©2026</span>
           
           <a 
             href="#portfolio" 

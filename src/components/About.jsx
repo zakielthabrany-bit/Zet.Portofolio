@@ -31,25 +31,25 @@ const textVariant = {
 
 const About = () => {
   return (
-    <section id="about" className="pt-32 pb-12 px-8 max-w-[1200px] mx-auto relative z-20">
+    <section id="about" className="pt-20 sm:pt-32 pb-12 px-5 sm:px-8 max-w-[1200px] mx-auto relative z-20">
       <div className="flex justify-center">
         <motion.div 
           variants={containerVariant}
           initial="hidden"
           whileInView="visible"
           viewport={{ once: false, amount: 0.2 }}
-          className="flex flex-col items-center text-center max-w-[700px]"
+          className="flex flex-col items-center text-center max-w-[700px] w-full"
         >
           <motion.h2 
             variants={textVariant}
-            className="text-5xl font-bold mb-12 tracking-tight font-heading"
+            className="text-4xl sm:text-5xl font-bold mb-8 sm:mb-12 tracking-tight font-heading"
           >
             Hey!
           </motion.h2>
-          <motion.p variants={textVariant} className="text-2xl font-medium mb-4 leading-relaxed">
+          <motion.p variants={textVariant} className="text-xl sm:text-2xl font-medium mb-4 leading-relaxed">
             I am ZET, a creative fullstack developer who designs and builds websites and landing pages.
           </motion.p>
-          <motion.p variants={textVariant} className="text-base opacity-70">
+          <motion.p variants={textVariant} className="text-base opacity-70 px-2">
             My journey revolves around turning ideas into clean, high-performing digital experiences.
           </motion.p>
           <motion.a 

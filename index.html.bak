@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZET | Creative Portfolio</title>
+    <meta name="description" content="Portfolio of ZET: Photography, Videography, Editing, and Graphic Design.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Sticky Navbar -->
+    <header class="navbar">
+        <nav class="nav-container">
+            <a href="#home" class="nav-logo">ZET</a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-item">About</a></li>
+                <li><a href="#services" class="nav-item">Services</a></li>
+                <li><a href="#portfolio" class="nav-item">Portfolio</a></li>
+                <li><a href="#contact" class="nav-item">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <ul>
+                <li><a href="#about" class="mobile-nav-item">About</a></li>
+                <li><a href="#services" class="mobile-nav-item">Services</a></li>
+                <li><a href="#portfolio" class="mobile-nav-item">Portfolio</a></li>
+                <li><a href="#contact" class="mobile-nav-item">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home / Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-header">
+                    <h1 class="hero-title">CREATIVE<br>PORTFOLIO</h1>
+                </div>
+                <div class="hero-details">
+                    <span class="year">©2026</span>
+
+                    <a href="#portfolio" class="cta-button">View Selected Works</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="section-container">
+                <h2 class="section-title">Hey!</h2>
+                <div class="about-grid">
+                    <div class="about-column">
+                        <p class="about-lead">I am ZET, a passionate creative professional with a rich background in visual arts.</p>
+                        <p class="about-sub">My journey revolves around creating high-quality, impactful visuals.</p>
+                    </div>
+                    <div class="about-column">
+                        <p class="about-text">From conceptualization to final delivery, I specialize in bringing ideas to life through a lens or a canvas. I thrive in dynamic environments and am driven by simple, structural concepts and intentional design.</p>
+                        <a href="#contact" class="link-btn">Let's talk ↗</a>
+                    </div>
+                </div>
+                <div class="about-quote-container">
+                    <h3 class="about-quote">From idea to launch, I build visually striking products built to move fast, stay simple, and perform in real-world scenarios, driven by strong, structural concepts and intentional design.</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="section-container">
+                <h2 class="section-title">Services</h2>
+                <ul class="services-list">
+                    <li class="service-item">
+                        <span class="service-name">Photography</span>
+                        <span class="service-tags">Commercial • Portrait • Event</span>
+                    </li>
+                    <li class="service-item">
+                        <span class="service-name">Videography</span>
+                        <span class="service-tags">Promo • Cinematic • Reel</span>
+                    </li>
+                    <li class="service-item">
+                        <span class="service-name">Editing</span>
+                        <span class="service-tags">Color Grading • VFX • Montage</span>
+                    </li>
+                    <li class="service-item">
+                        <span class="service-name">Graphic Design</span>
+                        <span class="service-tags">Branding • UI/UX • Social Media</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="section-container">
+                <div class="portfolio-header">
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+                
+                <div class="portfolio-category">
+                    <h3 class="category-title">Photography</h3>
+                    <div class="portfolio-grid">
+                        <div class="project-card">
+                            <div class="project-img" id="img-project-photo-1"></div>
+                            <div class="project-info">
+                                <h3 class="project-title">Urban Explorer</h3>
+                                <p class="project-category">Photography</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-img" id="img-project-photo-2"></div>
+                            <div class="project-info">
+                                <h3 class="project-title">Nature's Whisper</h3>
+                                <p class="project-category">Photography</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-img" id="img-project-photo-3"></div>
+                            <div class="project-info">
+                                <h3 class="project-title">Studio Portraits</h3>
+                                <p class="project-category">Photography</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-category">
+                    <h3 class="category-title">Videography & Editing</h3>
+                    <div class="portfolio-grid">
+                        <div class="project-card">
+                            <div class="project-img" id="img-project-video-1"></div>
+                            <div class="project-info">
+                                <h3 class="project-title">Neon Nights</h3>
+                                <p class="project-category">Videography • Editing</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-img" id="img-project-video-2"></div>
+                            <div class="project-info">
+                                <h3 class="project-title">Corporate Promo</h3>
+                                <p class="project-category">Videography • Editing</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-img" id="img-project-video-3"></div>
+                            <div class="project-info">
+                                <h3 class="project-title">Wedding Cinematic</h3>
+                                <p class="project-category">Videography • Editing</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-category">
+                    <h3 class="category-title">Design</h3>
+                    <div class="portfolio-grid">
+                        <div class="project-card">
+                            <div class="project-img" id="img-project-design-1"></div>
+                            <div class="project-info">
+                                <h3 class="project-title">Canvas Brand Identity</h3>
+                                <p class="project-category">Graphic Design</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-img" id="img-project-design-2"></div>
+                            <div class="project-info">
+                                <h3 class="project-title">Aura Web Design</h3>
+                                <p class="project-category">Graphic Design</p>
+                            </div>
+                        </div>
+                        <div class="project-card">
+                            <div class="project-img" id="img-project-design-3"></div>
+                            <div class="project-info">
+                                <h3 class="project-title">Eco Packaging</h3>
+                                <p class="project-category">Graphic Design</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-container contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">Let's talk.</h2>
+                    <p class="contact-desc">Got a project in mind? Let's create something awesome together.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">IG</a>
+                        <a href="#" aria-label="Twitter">TW</a>
+                        <a href="#" aria-label="LinkedIn">IN</a>
+                        <a href="#" aria-label="Email">EM</a>
+                    </div>
+                </div>
+                <div class="contact-form-container">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="John Doe">
+                            <span class="error-msg" id="name-error">Please enter your name.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            <span class="error-msg" id="email-error">Please enter a valid email.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Tell me about your project..."></textarea>
+                            <span class="error-msg" id="message-error">Please enter a message (min 10 chars).</span>
+                        </div>
+                        <button type="submit" class="submit-btn">Send Message ↗</button>
+                        <div id="form-success" class="form-success hidden">Message sent successfully!</div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <h2 class="footer-title">Scaling<br>Start-ups<br>for Growth.</h2>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Quick links</h4>
+                        <a href="#home">Home</a>
+                        <a href="#services">Services</a>
+                        <a href="#portfolio">Work</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Contact</h4>
+                        <a href="mailto:hello@zet.com">hello@zet.com</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span class="huge-text">ZET</span>
+                <div class="footer-meta">
+                    <span>©2026 ZET</span>
+                    <span>All rights reserved.</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <button id="lightbox-close" class="lightbox-close" aria-label="Close lightbox">&times;</button>
+        <div class="lightbox-content">
+            <img src="" alt="Expanded View" id="lightbox-img">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -13,7 +13,7 @@ const Navbar = () => {
   ];
 
   return (
-    <header className="fixed top-6 left-1/2 -translate-x-1/2 bg-[#111111]/95 text-white py-2 px-6 rounded-full z-50 w-[90%] max-w-[600px] flex justify-between items-center backdrop-blur-md font-heading">
+    <header className="fixed top-4 sm:top-6 left-1/2 -translate-x-1/2 bg-[#111111]/95 text-white py-2 px-4 sm:px-6 rounded-full z-50 w-[92%] sm:w-[90%] max-w-[600px] flex justify-between items-center backdrop-blur-md font-heading">
       <nav className="flex w-full justify-between items-center">
         <a href="#home" className="text-white font-bold text-xl no-underline">ZET</a>
         
@@ -48,7 +48,7 @@ const Navbar = () => {
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
-            className="absolute top-full left-0 right-0 bg-[#111111]/95 rounded-[20px] mt-4 p-4 flex flex-col gap-4 text-center md:hidden backdrop-blur-md"
+            className="absolute top-full left-0 right-0 bg-[#111111]/95 rounded-[20px] mt-4 p-4 flex flex-col gap-4 text-center md:hidden backdrop-blur-md max-h-[65vh] overflow-y-auto"
           >
             <ul className="list-none m-0 p-0 flex flex-col gap-2">
               {navItems.map((item) => (

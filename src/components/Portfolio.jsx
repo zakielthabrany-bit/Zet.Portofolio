@@ -27,13 +27,13 @@ const CategorySlider = ({ category, onImageClick }) => {
 
   return (
     <div className="mb-24 last:mb-0">
-      <div className="flex flex-col md:flex-row justify-between items-center mb-8 pr-8">
+      <div className="flex flex-col md:flex-row justify-between items-center mb-8 pr-4 sm:pr-8">
         <motion.h3 
           initial={{ opacity: 0, scale: 0.95 }}
           whileInView={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6, ease: "easeOut" }}
           viewport={{ once: false, amount: 0.3 }}
-          className="text-3xl font-heading inline-block border-b-2 border-[var(--color-text-main)] pb-2 mb-6 md:mb-0"
+          className="text-2xl sm:text-3xl font-heading inline-block border-b-2 border-[var(--color-text-main)] pb-2 mb-6 md:mb-0"
         >
           {category.title}
         </motion.h3>
@@ -47,7 +47,7 @@ const CategorySlider = ({ category, onImageClick }) => {
       >
         <div 
           ref={carouselRef} 
-          className="flex gap-6 text-left overflow-x-auto pb-8 snap-x snap-mandatory"
+          className="flex gap-4 sm:gap-6 text-left overflow-x-auto pb-8 pr-4 sm:pr-8 snap-x snap-mandatory"
           style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
         >
           {category.projects.map((project) => (
@@ -60,7 +60,7 @@ const CategorySlider = ({ category, onImageClick }) => {
               }}
               className={`snap-start flex-shrink-0 w-[85vw] sm:w-[400px] md:w-[450px] lg:w-[calc((100%-3rem)/3)] bg-white rounded-2xl overflow-hidden group ${project.url || project.image ? 'cursor-pointer' : ''}`}
             >
-              <div className="h-64 w-full relative overflow-hidden pointer-events-none">
+              <div className="h-52 sm:h-64 w-full relative overflow-hidden pointer-events-none">
                 {project.image ? (
                   <motion.div
                     initial={{ scale: 1.15 }}
@@ -80,7 +80,7 @@ const CategorySlider = ({ category, onImageClick }) => {
                   <div className="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-white/90 backdrop-blur flex items-center justify-center text-lg font-bold">↗</div>
                 )}
               </div>
-              <div className="p-6 relative z-20 pointer-events-none">
+              <div className="p-5 sm:p-6 relative z-20 pointer-events-none">
                 <h3 className="font-heading text-xl font-bold mb-1">{project.title}</h3>
                 <p className="text-sm opacity-60 m-0">{project.description || project.category}</p>
               </div>
@@ -106,21 +106,21 @@ const Portfolio = () => {
   }, [selectedImage]);
 
   return (
-    <section id="portfolio" className="pt-12 pb-24 max-w-[1400px] mx-auto overflow-hidden relative">
-      <div className="text-center mb-16 px-8">
+    <section id="portfolio" className="pt-12 pb-16 sm:pb-24 max-w-[1400px] mx-auto overflow-hidden relative">
+      <div className="text-center mb-12 sm:mb-16 px-5 sm:px-8">
         <motion.h2 
           initial={{ opacity: 0, y: 30, filter: 'blur(8px)' }}
           whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           viewport={{ once: false, amount: 0.3 }}
-          className="text-5xl font-bold font-heading"
+          className="text-4xl sm:text-5xl font-bold font-heading"
         >
           Featured Projects
         </motion.h2>
-        <p className="opacity-60 mt-4 max-w-lg mx-auto">Swipe or drag to explore my website &amp; landing page projects</p>
+        <p className="opacity-60 mt-4 max-w-lg mx-auto text-sm sm:text-base">Swipe or drag to explore my website &amp; landing page projects</p>
       </div>
 
-      <div className="pl-8">
+      <div className="pl-4 sm:pl-8">
         {categories.map((category) => (
           <CategorySlider key={category.title} category={category} onImageClick={setSelectedImage} />
         ))}
@@ -147,7 +147,7 @@ const Portfolio = () => {
             
             <button 
               onClick={() => setSelectedImage(null)}
-              className="absolute top-6 right-6 text-white w-12 h-12 flex items-center justify-center rounded-full bg-black/50 hover:bg-white hover:text-black transition-colors"
+              className="absolute top-4 right-4 sm:top-6 sm:right-6 text-white w-12 h-12 flex items-center justify-center rounded-full bg-black/50 hover:bg-white hover:text-black transition-colors"
             >
               ✕
             </button>

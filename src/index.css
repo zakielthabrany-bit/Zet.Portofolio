@@ -26,6 +26,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
   }
   body {
     background-color: var(--color-bg-main);
@@ -36,6 +38,14 @@
   }
   h1, h2, h3, h4 {
     font-family: var(--font-heading);
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  /* Biar anchor tidak ketutup navbar yang fixed */
+  section[id] {
+    scroll-margin-top: 96px;
   }
 }
 

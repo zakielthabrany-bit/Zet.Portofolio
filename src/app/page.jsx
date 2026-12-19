@@ -52,7 +52,7 @@ export default function Home() {
         columns={footerColumns}
         preset="night"
         palette={{ warm: '#ff3333' }}
-        height="480px"
+        height="clamp(340px, 55vw, 480px)"
       />
     </>
   );

@@ -24,6 +24,8 @@ const cardVariant = {
 
 const CategorySlider = ({ category, onImageClick }) => {
   const carouselRef = useRef(null);
+  // Hanya tampilkan proyek yang sudah punya gambar atau link.
+  const projects = category.projects.filter((project) => project.image || project.url);
 
   return (
     <div className="mb-24 last:mb-0">
@@ -50,7 +52,7 @@ const CategorySlider = ({ category, onImageClick }) => {
           className="flex gap-4 sm:gap-6 text-left overflow-x-auto pb-8 pr-4 sm:pr-8 snap-x snap-mandatory"
           style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
         >
-          {category.projects.map((project) => (
+          {projects.map((project) => (
             <motion.div 
               key={project.id}
               variants={cardVariant}

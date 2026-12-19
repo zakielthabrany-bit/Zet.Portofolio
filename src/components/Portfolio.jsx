@@ -49,7 +49,7 @@ const CategorySlider = ({ category, onImageClick }) => {
       >
         <div 
           ref={carouselRef} 
-          className="flex gap-4 sm:gap-6 text-left overflow-x-auto pb-8 pr-4 sm:pr-8 snap-x snap-mandatory"
+          className="flex flex-col md:flex-row gap-6 text-left md:overflow-x-auto pb-8 pr-4 sm:pr-8 md:snap-x md:snap-mandatory"
           style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
         >
           {projects.map((project) => (
@@ -60,7 +60,7 @@ const CategorySlider = ({ category, onImageClick }) => {
                 if (project.url) window.open(project.url, '_blank', 'noopener,noreferrer');
                 else if (project.image) onImageClick(project.image);
               }}
-              className={`snap-start flex-shrink-0 w-[85vw] sm:w-[400px] md:w-[450px] lg:w-[calc((100%-3rem)/3)] bg-white rounded-2xl overflow-hidden group ${project.url || project.image ? 'cursor-pointer' : ''}`}
+              className={`snap-start flex-shrink-0 w-full md:w-[450px] lg:w-[calc((100%-3rem)/3)] bg-white rounded-2xl overflow-hidden group ${project.url || project.image ? 'cursor-pointer' : ''}`}
             >
               <div className="h-52 sm:h-64 w-full relative overflow-hidden pointer-events-none">
                 {project.image ? (

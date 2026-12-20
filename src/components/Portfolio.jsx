@@ -115,7 +115,7 @@ const Portfolio = () => {
           whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           viewport={{ once: false, amount: 0.3 }}
-          className="text-4xl sm:text-5xl font-bold font-heading"
+          className="text-4xl sm:text-5xl font-bold font-pixel"
         >
           Featured Projects
         </motion.h2>

@@ -9,6 +9,7 @@ export default {
     extend: {
       fontFamily: {
         heading: ['Grape Soda', 'Space Grotesk', 'sans-serif'],
+        pixel: ['Silkscreen', 'monospace'],
         body: ['Inter', 'sans-serif'],
       },
     },

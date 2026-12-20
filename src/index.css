@@ -15,6 +15,7 @@
 
 :root {
   --font-heading: 'Grape Soda', 'Space Grotesk', sans-serif;
+  --font-pixel: 'Silkscreen', monospace;
   --color-bg-main: #f4f4f0;
   --color-text-main: #111111;
   --color-accent: #000000;
@@ -52,6 +53,9 @@
 @layer utilities {
   .font-heading {
     font-family: var(--font-heading);
+  }
+  .font-pixel {
+    font-family: var(--font-pixel);
   }
   .font-body {
     font-family: 'Inter', sans-serif;

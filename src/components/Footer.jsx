@@ -18,7 +18,7 @@ const Footer = () => {
           viewport={{ once: false, amount: 0.15 }}
           className="flex flex-col md:flex-row justify-between items-start md:items-center mb-16 gap-8"
         >
-          <h2 className="text-4xl sm:text-6xl md:text-[5rem] font-bold m-0 leading-[0.9] tracking-tight font-heading">
+          <h2 className="text-4xl sm:text-5xl md:text-[4rem] font-bold m-0 leading-[0.9] font-pixel">
             LET'S CREATE<br />TOGETHER
           </h2>
           <a 

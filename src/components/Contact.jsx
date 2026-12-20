@@ -24,7 +24,7 @@ const Contact = () => {
         viewport={{ once: false, amount: 0.15 }}
         className="max-w-[500px]"
       >
-        <h2 className="text-4xl sm:text-5xl font-bold mb-6 font-heading">Get in Touch</h2>
+        <h2 className="text-4xl sm:text-5xl font-bold mb-6 font-pixel">Get in Touch</h2>
         <p className="text-base sm:text-lg opacity-80 mb-10 sm:mb-12 max-w-[400px]">
           Interested in working together or have a question? Drop a message and I'll get back to you as soon as possible.
         </p>

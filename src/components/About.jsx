@@ -47,7 +47,7 @@ const About = () => {
             Hey!
           </motion.h2>
           <motion.p variants={textVariant} className="text-xl sm:text-2xl font-medium mb-4 leading-relaxed">
-            I am ZET, a creative fullstack developer who designs and builds websites and landing pages.
+            I am ZET, a creative developer who designs and builds websites and landing pages.
           </motion.p>
           <motion.p variants={textVariant} className="text-base opacity-70 px-2">
             My journey revolves around turning ideas into clean, high-performing digital experiences.
